@@ -1,0 +1,23 @@
+Access Results Log
+-----------------------------------------------------------------
+This file stores the results of registration validation attempts.
+Submitted details are displayed below after each form submission.
+
+-----------------------------------------------------------------
+
+
+[2026-04-28T18:37:05.442Z] Successful. | Bontle, ***********, 245154873888
+[2026-04-28T18:37:57.298Z] Access Denied! Invalid data. | , ***********, 245154873888
+[2026-04-28T18:38:23.452Z] Access Denied! Invalid data. | 123456, ***********, 245154873888
+[2026-04-28T18:39:36.288Z] Access Denied! Invalid data. | Bontle, *******, 245154873888
+[2026-04-28T18:40:26.988Z] Access Denied! Invalid data. | Bontle, **************************, 245154873888
+[2026-04-28T18:40:43.245Z] Access Denied! Invalid data. | Bontle, *********, 245154873888
+[2026-04-28T18:41:22.773Z] Access Denied! Invalid data. | Bontle, ***********, 245154873888
+[2026-04-28T18:41:55.686Z] Access Denied! Invalid data. | Bontle, ***********, foo123456doo
+[2026-04-28T18:42:15.103Z] Access Denied! Invalid data. | Bontle, ***********, 12345678:8986
+[2026-04-28T18:42:48.315Z] Access Denied! Invalid data. | Bontle, ***********, 123567898
+[2026-04-28T18:43:09.658Z] Access Denied! Invalid data. | Bontle, ***********, 111/112/222/
+[2026-04-28T18:43:29.483Z] Successful. | Bontle, ***********, 123456786544
+[2026-04-28T18:43:40.916Z] Access Denied! Invalid data. | Bontle, ***********, 245154873888 
+[2026-04-28T18:44:51.863Z] Successful. | Bontle, ***********, 245154873888
+[2026-04-28T18:45:02.896Z] Access Denied! Invalid data. | Bontle, ***********, 245154873888 

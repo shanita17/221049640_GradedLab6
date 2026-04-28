@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+fieldset {
+  border: 2px solid #333;
+  padding: 20px 30px;
+  background-color: #fff;
+  width: 350px;
+}
+
+label,
+input[type="text"] {
+  display: inline-block;
+  margin: 6px 0;
+}
+
+.field-label {
+  background-color: #4a90d9;
+  color: white;
+  padding: 4px 10px;
+  width: 90px;
+  text-align: center;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  border: 1px solid #999;
+  padding: 4px 8px;
+  width: 200px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.submit-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+input[type="submit"] {
+  background-color: #4a90d9;
+  color: white;
+  border: none;
+  padding: 6px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+input[type="submit"]:hover {
+  background-color: #357abd;
+}
